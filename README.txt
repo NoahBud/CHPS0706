@@ -1,6 +1,6 @@
 Projet CHPS0706 - Refroidissement de l'eau entre la clim et ROMEO
 Solveur éléments finis P1 en Python
-Noah Budai et [NOM DU BINOME] - M1 CHPS, Université de Reims
+Noah Budai et Kevin WILLIAM - M1 CHPS, Université de Reims
 
 ------------------------------------------------------------
 1. CE QUE FAIT LE PROGRAMME
