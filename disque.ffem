@@ -1,20 +1,9 @@
-// fichier disque.ffem (FreeFem++)
-// =================================================
-// maillage de la section du tuyau : disque de rayon R
-// =================================================
-// D'où ça vient :
-//   - le cercle (border en cos/sin + buildmesh) : TP1 exo 6, "cercle centré à l'origine"
-//   - savemesh pour créer le .msh               : TP1 exo 5
-//   - le rayon R = 0.05                         : notes du projet p.5 (paramètres fixés)
-// À quoi ça sert : créer disque.msh, qui est lu ensuite par projet_romeo.py
+// maillage de la section du tuyau = un disque de rayon R (comme au TP1)
+real R = 0.05; //rayon en m
+int FourierRobin = 1; // référence du bord (contact eau/tuyau)
 
-real R = 0.05;        // rayon de la section (en m)
-int FourierRobin = 1; // référence du bord (contact eau / tuyau en inox)
-
-// t = angle, on fait le tour complet du cercle
-// différence avec le TP1 : un seul bord, car la condition est la même partout (notes du projet p.2)
 border c1(t=0, 2*pi){ x=R*cos(t); y=R*sin(t); label=FourierRobin; }
 
-mesh Th = buildmesh(c1(100)); // 100 arêtes sur le bord
+mesh Th = buildmesh(c1(100)); // 100 car en dessous le maillage est trop imprécis
 plot(Th);
 savemesh(Th, "disque.msh");
