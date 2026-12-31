@@ -25,21 +25,23 @@ Il fait dans l'ordre :
   disque.ffem       le script FreeFem++ qui crée disque.msh
   README.txt        ce fichier
   visualisations.py les visualisations graphiques du problème
+  experiences_complementaires.py   deux expériences en plus (partie 5 du rapport)
+  rapport.pdf       la documentation
 
 3. UTILISATION
 ------------------------------------------------------------
-Il faut Python 3 avec numpy (pip install numpy).
-disque.msh doit être dans le même dossier que projet_romeo.py. Ensuite :
+Il faut Python 3 avec numpy et matplotlib (pip install numpy matplotlib).
+Tous les fichiers doivent être dans le même dossier. Ensuite, dans cet ordre :
 
-    python3 projet_romeo.py
-
-Tout s'affiche dans le terminal. 
+    python3 projet_romeo.py                  le solveur
+    python3 visualisations.py                les figures (dossier figures/)
+    python3 experiences_complementaires.py   facultatif 
 
 Pour créer le maillage :
 
     FreeFem++ disque.ffem
 
-4. FICHIERS CREES PAR LE PROGRAMME
+4. FICHIERS CREES PAR LE PROGRAMME (resultats/)
 ------------------------------------------------------------
   resultats_trajet.txt   instant (s), distance (m), température moyenne (°C)
   resultats_uc.txt       uc (°C), moyenne à l'arrivée (°C)

@@ -26,7 +26,7 @@ trajet = np.loadtxt("resultats/resultats_trajet.txt")
 distances = trajet[:, 1]
 moyennes = trajet[:, 2]
 
-essais_uc = np.loadtxt("resultats/resultats_uc.txt")
+essais_uc = np.loadtxt("resultats/resultats_uc.txt", ndmin=2)
 essais_V = np.loadtxt("resultats/resultats_V.txt")
 essais_alpha = np.loadtxt("resultats/resultats_alpha.txt")
 
